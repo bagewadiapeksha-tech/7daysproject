@@ -1,0 +1,40 @@
+.main-heading{
+    color:red;
+    background-color:aqua;
+    text-align:center;
+    font-size:50px;
+    font-weight:bold;
+    border:12px 
+}
+.main-heading:hover{
+    box-shadow: 20px 25px red;
+}
+.h1{
+  background-color: aqua;
+  padding-top: 30px;
+  padding-left: 30px; 
+  padding-bottom: 30px; 
+  padding-right: 30px;
+  padding: 60px;
+  font-size: 30px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  margin-left: 30px;
+  margin: 30px;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 100px;
+}
+
+.h1:hover{
+box-shadow: 30px 50px purple;
+}
+.box1{
+    color:red;
+    background-color:aqua;
+    text-align:center;
+    font-size:50px;
+    font-weight:bold;
+    border:12px 
+
+}

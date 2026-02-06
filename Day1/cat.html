@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>cat project</title>
+    <style>
+        .image-container{
+            display:flex;
+            flex-direction:column;
+        }
+        .main-parent{
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            height:100vh;
+            align-items:center;
+            background-color:#000;
+        }
+        .bulb-style{
+            height:250px;
+            width:250px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-parent">
+        <div class="image-container">
+            <img class="bulb-style"id="bulbid" src="https://plus.unsplash.com/premium_photo-1661922429968-b4794e688dc4?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGxpZ2h0JTIwYnVsYnxlbnwwfHwwfHx8MA%3D%3D"alt="bulb image">
+            <img class="bulb-style"id="catid" src="https://t3.ftcdn.net/jpg/07/03/40/58/360_F_703405816_7q8AyFCKGJQdNfYBpduyVoBG5dGolRJS.jpg"alt="cat image">
+        </div>
+        <div>
+            <button onclick="bulbon()"style="background-color:red;color:white;padding:10px;border-radius:20px;">Bulb on</button>
+            <button onclick="bulboff()"style="background-color:rgb(2,83,16);color:white;padding:10px;border-radius:20px">Bulb off</button>
+        </div>
+    </div>
+    <script>
+        let bulbimage=document.getElementById("bulbid");
+        console.log(bulbimage);
+        let catimage=document.getElementById("catid");
+        console.log(catimage);
+
+        function bulbon(){
+            //console.log("bulbon");
+            bulbimage.src="https://plus.unsplash.com/premium_photo-1661922429968-b4794e688dc4?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGxpZ2h0JTIwYnVsYnxlbnwwfHwwfHx8MA%3D%3D";
+            catimage.src="https://t3.ftcdn.net/jpg/07/03/40/58/360_F_703405816_7q8AyFCKGJQdNfYBpduyVoBG5dGolRJS.jpg";
+        }
+
+        function bulboff(){
+            console.log("bulb off");
+            bulbimage.src="https://images.unsplash.com/photo-1529310399831-ed472b81d589?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&w=1000&q=80";
+            catimage.src="https://t1.ea.ltmcdn.com/en/posts/1/3/5/why_do_cats_eyes_glow_in_the_dark_2531_orig.jpg";
+        }
+    </script>
+</body>
+</html>

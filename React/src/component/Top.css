@@ -1,0 +1,7 @@
+.main-head{
+    display:flex;
+    flex-direction:row;
+    justify-content:end;
+    align-items: start;
+    gap: 5px;
+}
